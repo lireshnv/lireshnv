@@ -1,6 +1,6 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,48:25145B,100:00D4FF&height=190&section=header&text=LIRESH%20N.V.&fontSize=58&fontColor=FFFFFF&fontFamily=JetBrains%20Mono&fontAlignY=36&desc=AI%20%2F%20ML%20%E2%80%A2%20AGENTIC%20AI%20%E2%80%A2%20BUILDER&descSize=14&descAlignY=60&animation=twinkling" alt="Animated LIRESH N.V. neon header" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=700&color=62E8FF&center=true&vCenter=true&width=760&height=38&lines=Building+AI-powered+products;Engineering+agentic+workflows;Turning+ideas+into+useful+software;Learn+%E2%86%92+Build+%E2%86%92+Ship" alt="Animated developer tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=62E8FF&center=true&vCenter=true&width=540&height=42&lines=Building+AI-powered+products;Engineering+agentic+workflows;Turning+ideas+into+useful+software;Learn+%E2%86%92+Build+%E2%86%92+Ship" alt="Animated developer tagline" />
   <br />
   <a href="https://github.com/lireshnv"><img src="https://img.shields.io/badge/GitHub-lireshnv-161B22?style=for-the-badge&logo=github" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/liresh-nv/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
@@ -39,14 +39,14 @@
 
 <table border="0" width="100%" cellspacing="0" cellpadding="10">
   <tr>
-    <td width="50%" valign="middle">
+    <td width="50%" valign="top">
       <img src="./assets/projects/aura-chopper.webp" width="92" align="left" alt="Chopper-inspired AURA project artwork" />
       <b>AURA</b><br />
       <sub>CHOPPER · THE DOCTOR</sub><br />
       Personal-baseline well-being intelligence with explainable early warnings and human-led support.
       <br clear="left" />
     </td>
-    <td width="50%" valign="middle">
+    <td width="50%" valign="top">
       <img src="./assets/projects/skilldex-robin.webp" width="92" align="left" alt="Robin-inspired SkillDex project artwork" />
       <b>SkillDex</b><br />
       <sub>ROBIN · THE SCHOLAR</sub><br />
@@ -56,14 +56,14 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="middle">
+    <td width="50%" valign="top">
       <img src="./assets/projects/invoiceiq-nami.webp" width="92" align="left" alt="Nami-inspired InvoiceIQ project artwork" />
       <b>InvoiceIQ</b><br />
       <sub>NAMI · THE NAVIGATOR</sub><br />
       Zero-OCR invoice intelligence: extraction, PO/vendor checks, duplicate signals and risk-based routing.
       <br clear="left" />
     </td>
-    <td width="50%" valign="middle">
+    <td width="50%" valign="top">
       <img src="./assets/projects/poseidon-shirahoshi.webp" width="92" align="left" alt="Shirahoshi and Sea Kings-inspired Project Poseidon artwork" />
       <b>Project Poseidon</b><br />
       <sub>SHIRAHOSHI · THE SEA PRINCESS</sub><br />
@@ -72,14 +72,14 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="middle">
+    <td width="50%" valign="top">
       <img src="./assets/projects/agent-agro-usopp.webp" width="92" align="left" alt="Usopp-inspired Agent Agro project artwork" />
       <b>Agent Agro</b><br />
       <sub>USOPP · THE INVENTOR</sub><br />
       Five agents connect farm insights, harvest inventory, food rescue, logistics and orchestration.
       <br clear="left" />
     </td>
-    <td width="50%" valign="middle">
+    <td width="50%" valign="top">
       <img src="./assets/projects/gotcha-franky.webp" width="92" align="left" alt="Franky-inspired GOTCHA project artwork" />
       <b>GOTCHA</b><br />
       <sub>FRANKY · THE CYBORG</sub><br />
@@ -110,7 +110,7 @@
   <img src="https://github-profile-trophy.vercel.app/?username=lireshnv&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1&column=6" alt="GitHub profile trophies" />
 </div>
 
-### 🐍 CONTRIBUTION SNAKE
+<h3 align="center">🐍 CONTRIBUTION SNAKE</h3>
 
 <div align="center">
   <picture>
