@@ -107,7 +107,7 @@
   <br />
   <img src="https://streak-stats.demolab.com?user=lireshnv&hide_border=true&background=0D1117&ring=62E8FF&fire=9B7BFF&currStreakLabel=E6EDF3&sideLabels=E6EDF3&dates=8B949E" alt="GitHub contribution streak" />
   <br />
-  <img src="https://github-profile-trophy.vercel.app/?username=lireshnv&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1&column=6" alt="GitHub profile trophies" />
+  <img src="https://github-profile-trophy-unserori.vercel.app/?username=lireshnv&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1&column=6" alt="GitHub profile trophies" />
 </div>
 
 <h3 align="center">🐍 CONTRIBUTION SNAKE</h3>
