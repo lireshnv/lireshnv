@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 164" role="img" aria-labelledby="title">
+<title id="title">Grand Line navigation console</title>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#19364a"/></pattern></defs>
+<style>@keyframes scan{to{transform:rotate(360deg)}} .beam{transform-origin:608px 82px;animation:scan 18s linear infinite}@media(prefers-reduced-motion:reduce){.beam{animation:none}}</style>
+<rect width="760" height="164" rx="12" fill="#091b30"/>
+<rect width="760" height="164" rx="12" fill="url(#grid)"/>
+<path d="M-5 140Q68 112 112 137T218 133T333 125T450 112L501 78H535" fill="none" stroke="#54daca" stroke-width="2" stroke-dasharray="5 5"/>
+<g font-family="monospace"><text x="32" y="48" font-size="16" letter-spacing="3" fill="#7ee4df">EXPLORER’S LOG</text><text x="30" y="99" fill="#ffda87" font-size="44" font-weight="bold">Grand Line</text></g>
+<g fill="none" stroke="#368c96"><circle cx="608" cy="82" r="64"/><circle cx="608" cy="82" r="45"/><circle cx="608" cy="82" r="23"/><path d="M535 82h146M608 12v140"/></g>
+<path class="beam" d="M608 82l44-44a62 62 0 0 1 17 34z" fill="#51efdb" opacity=".35"/>
+<path d="M567 115l26-22 18 2 25-39" fill="none" stroke="#65e4da" stroke-width="2"/><path d="m636 49 6 12-6-3-6 3z" fill="#ffd277"/>
+</svg>
